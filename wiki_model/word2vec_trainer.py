@@ -30,9 +30,6 @@ if __name__ == '__main__':
     inp, outp = sys.argv[1:3]
 
     # Word2vec model configuration
-    model = Word2Vec(LineSentence(inp), size=400, window=5, min_count=5, workers= multiprocessing.cpu_count())
-
-    # Trip unneeded model memory = use (much) less RAM
-    model.init_sims(replace=True)
+    model = Word2Vec(LineSentence(inp), vector_size=400, window=5, min_count=5, workers= multiprocessing.cpu_count())
 
     model.save(outp)

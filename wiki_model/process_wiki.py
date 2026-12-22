@@ -32,7 +32,7 @@ if __name__ == '__main__':
     i = 0
 
     output = open(outp, 'w')
-    wiki = WikiCorpus(inp, lemmatize=False, dictionary={})
+    wiki = WikiCorpus(inp, dictionary={})
     for text in wiki.get_texts():
         output.write(space.join(text) + "\n")
 

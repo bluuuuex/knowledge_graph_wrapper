@@ -5,8 +5,10 @@ This is a test project to mimic the performance of the knowledge graph
 ## Installation
 
 Install [requirements.txt](https://github.com/Frexiona/gensim_word2vec/blob/master/requirements.txt)
+Requires Python 3.12 or later.
+
 ```bash
-pip install requirements.txt
+pip install -r requirements.txt
 ```
 
 ## Project Structure
